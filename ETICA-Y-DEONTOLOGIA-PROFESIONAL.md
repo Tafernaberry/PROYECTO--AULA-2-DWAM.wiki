@@ -1,0 +1,4 @@
+1- SE COMETIO UNA INFRACCION EN LA PUBLICACION DE LOS DATOS DE LOS DUEÑOS DE LAS PERSONAS YA QUE NO CONTABA CON EL PERMISO DE LAS PERSONAS DE LOS DATOS INVOLUCRADOS
+2 - LEY QUE AH SIDO VIOLADA Ley 25.326, DECRETO 1558
+3 -la denuncia se puede realizar en : la Dirección Nacional de Protección de Datos Personales, se lo puede denunciar por divulgar informacion sin mi consentimiento.
+4 - Los reponsables segun nuestro criterio son los dueños de la veterinaria por ser el propetiario del sitio web y no verificar antes el producto publicado, y el programador que realizo la pagina web por no conocer las leyes impuestas.
