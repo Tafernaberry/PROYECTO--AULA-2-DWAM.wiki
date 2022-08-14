@@ -1,3 +1,2 @@
-Welcome to the PROYECTO--AULA-2-DWAM wiki!
-
+RETROSPECTIVA https://ideaboardz.com/for/AULA%202%20GRUPO%204/4601230
 
